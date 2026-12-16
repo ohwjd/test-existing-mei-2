@@ -1,0 +1,1493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Blume und Duft</title>
+        <composer>Franz Liszt</composer>
+        <lyricist>Friedrich Hebbel</lyricist>
+      </titleStmt>
+      <pubStmt>
+        <unpub>Transcription of a scanned print (Blume_und_Duft.pdf), not published.</unpub>
+      </pubStmt>
+      <sourceDesc>
+        <source>
+          <bibl>
+            <title>Blume und Duft</title>
+            <composer>Franz Liszt</composer>
+            <lyricist>Friedrich Hebbel</lyricist>
+            <biblScope unit="page">31–32</biblScope>
+          </bibl>
+        </source>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application>
+          <name>Claude (manual transcription from page images)</name>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <p>Pitches under the 8va lines (bars 15–16, 18–19, right hand) are encoded at written pitch with @oct.ges for the sounding octave. Accidentals printed in the source are encoded with @accid, implied ones with @accid.ges.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <workList>
+      <work>
+        <title>Blume und Duft</title>
+        <composer>Franz Liszt</composer>
+        <lyricist>Friedrich Hebbel</lyricist>
+        <creation>Published <date isodate="1862">1862</date>.</creation>
+        <perfMedium>
+          <perfResList>
+            <perfRes count="1">Voice (baritone or mezzo-soprano)</perfRes>
+            <perfRes count="1">Piano</perfRes>
+          </perfResList>
+        </perfMedium>
+      </work>
+    </workList>
+    <manifestationList>
+      <manifestation>
+        <titleStmt>
+          <title>Blume und Duft. Gedicht von Friedrich Hebbel.</title>
+          <composer>Franz Liszt</composer>
+        </titleStmt>
+        <pubStmt>
+          <date>Veröffentlicht 1862.</date>
+        </pubStmt>
+        <physDesc>
+          <plateNum>F.L. VII 75</plateNum>
+          <extent unit="page">2 (pages numbered 31–32)</extent>
+        </physDesc>
+      </manifestation>
+    </manifestationList>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.sym="common" meter.count="4" meter.unit="4" keysig="0">
+            <staffGrp>
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2">
+                <label>Singstimme. (Bariton oder Mezzosopran.)</label>
+              </staffDef>
+              <staffGrp symbol="brace" bar.thru="true">
+                <label>Klavier.</label>
+                <staffDef n="2" lines="5" clef.shape="G" clef.line="2"/>
+                <staffDef n="3" lines="5" clef.shape="F" clef.line="4"/>
+              </staffGrp>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <pb n="31"/>
+            <measure n="1">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m1s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m1s2e0" dur="8"/>
+                  <chord xml:id="m1s2e1" dur="4">
+                    <note xml:id="m1s2e1n0" pname="c" oct="5"/>
+                    <note xml:id="m1s2e1n1" pname="e" oct="5"/>
+                    <note xml:id="m1s2e1n2" pname="a" oct="5" accid="f"/>
+                  </chord>
+                  <chord xml:id="m1s2e2" dur="8" artic="stacc">
+                    <note xml:id="m1s2e2n0" pname="c" oct="5"/>
+                    <note xml:id="m1s2e2n1" pname="e" oct="5"/>
+                    <note xml:id="m1s2e2n2" pname="a" oct="5" accid.ges="f"/>
+                  </chord>
+                  <chord xml:id="m1s2e3" dur="8" artic="stacc">
+                    <note xml:id="m1s2e3n0" pname="c" oct="5"/>
+                    <note xml:id="m1s2e3n1" pname="e" oct="5"/>
+                    <note xml:id="m1s2e3n2" pname="a" oct="5" accid.ges="f"/>
+                  </chord>
+                  <rest xml:id="m1s2e4" dur="8"/>
+                  <rest xml:id="m1s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m1s3e0" dur="4"/>
+                  <clef shape="G" line="2"/>
+                  <note xml:id="m1s3e1" pname="g" oct="4" dur="2" dots="1" accid="f" tie="i"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m1s2e2" endid="#m1s2e3"/>
+              <tempo staff="1" tstamp="1" place="above">Ziemlich langsam, innigst bewegt.</tempo>
+              <dynam staff="2" tstamp="1.5" place="below">pp</dynam>
+              <dir staff="3" tstamp="2" place="below"><rend fontstyle="italic">una corda</rend></dir>
+              <hairpin form="dim" staff="3" tstamp="2" tstamp2="0m+4.5" place="below"/>
+            </measure>
+            <measure n="2">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m2s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m2s2e0" dur="8"/>
+                  <chord xml:id="m2s2e1" dur="4">
+                    <note xml:id="m2s2e1n0" pname="c" oct="5"/>
+                    <note xml:id="m2s2e1n1" pname="e" oct="5" accid="f"/>
+                    <note xml:id="m2s2e1n2" pname="a" oct="5" accid="n"/>
+                  </chord>
+                  <chord xml:id="m2s2e2" dur="8" artic="stacc">
+                    <note xml:id="m2s2e2n0" pname="c" oct="5"/>
+                    <note xml:id="m2s2e2n1" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m2s2e2n2" pname="a" oct="5"/>
+                  </chord>
+                  <chord xml:id="m2s2e3" dur="8" artic="stacc">
+                    <note xml:id="m2s2e3n0" pname="c" oct="5"/>
+                    <note xml:id="m2s2e3n1" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m2s2e3n2" pname="a" oct="5"/>
+                  </chord>
+                  <rest xml:id="m2s2e4" dur="8"/>
+                  <rest xml:id="m2s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="m2s3e0" pname="g" oct="4" dur="4" accid.ges="f" tie="t"/>
+                  <note xml:id="m2s3e1" pname="f" oct="4" dur="4"/>
+                  <rest xml:id="m2s3e2" dur="2"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m2s2e2" endid="#m2s2e3"/>
+              <slur staff="3" startid="#m2s3e0" endid="#m2s3e1"/>
+            </measure>
+            <measure n="3">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m3s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m3s2e0" dur="8"/>
+                  <chord xml:id="m3s2e1" dur="4">
+                    <note xml:id="m3s2e1n0" pname="d" oct="5" accid="s"/>
+                    <note xml:id="m3s2e1n1" pname="f" oct="5" accid="s"/>
+                    <note xml:id="m3s2e1n2" pname="b" oct="5"/>
+                  </chord>
+                  <chord xml:id="m3s2e2" dur="8" artic="stacc">
+                    <note xml:id="m3s2e2n0" pname="d" oct="5" accid.ges="s"/>
+                    <note xml:id="m3s2e2n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m3s2e2n2" pname="b" oct="5"/>
+                  </chord>
+                  <chord xml:id="m3s2e3" dur="8" artic="stacc">
+                    <note xml:id="m3s2e3n0" pname="d" oct="5" accid.ges="s"/>
+                    <note xml:id="m3s2e3n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m3s2e3n2" pname="b" oct="5"/>
+                  </chord>
+                  <rest xml:id="m3s2e4" dur="8"/>
+                  <rest xml:id="m3s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m3s3e0" dur="4"/>
+                  <note xml:id="m3s3e1" pname="a" oct="4" dur="2" dots="1" tie="i"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m3s2e2" endid="#m3s2e3"/>
+              <hairpin form="dim" staff="3" tstamp="2" tstamp2="1m+2" place="below"/>
+            </measure>
+            <measure n="4">
+              <staff n="1">
+                <layer n="1">
+                  <rest xml:id="m4s1e0" dur="2"/>
+                  <rest xml:id="m4s1e1" dur="4"/>
+                  <note xml:id="m4s1e2" pname="c" oct="5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m4s2e0" dur="8"/>
+                  <chord xml:id="m4s2e1" dur="4">
+                    <note xml:id="m4s2e1n0" pname="e" oct="5" accid="f"/>
+                    <note xml:id="m4s2e1n1" pname="f" oct="5" accid="s"/>
+                    <note xml:id="m4s2e1n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m4s2e2" dur="8" artic="stacc">
+                    <note xml:id="m4s2e2n0" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m4s2e2n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m4s2e2n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m4s2e3" dur="8" artic="stacc">
+                    <note xml:id="m4s2e3n0" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m4s2e3n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m4s2e3n2" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m4s2e4" dur="8"/>
+                  <rest xml:id="m4s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="m4s3e0" pname="a" oct="4" dur="4" tie="t"/>
+                  <note xml:id="m4s3e1" pname="a" oct="4" dur="4" accid="f"/>
+                  <rest xml:id="m4s3e2" dur="2"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m4s2e2" endid="#m4s2e3"/>
+              <slur staff="3" startid="#m4s3e0" endid="#m4s3e1"/>
+              <dynam staff="1" tstamp="4" place="above">p</dynam>
+            </measure>
+            <sb/>
+            <measure n="5">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m5s1e0" pname="c" oct="5" dur="4" dots="1">
+                    <verse n="1"><syl wordpos="i" con="d">Früh</syl></verse>
+                  </note>
+                  <note xml:id="m5s1e1" pname="b" oct="4" dur="8" accid="f">
+                    <verse n="1"><syl wordpos="t">lings</syl></verse>
+                  </note>
+                  <note xml:id="m5s1e2" pname="a" oct="4" dur="4" accid="f">
+                    <verse n="1"><syl wordpos="i" con="d">Hei</syl></verse>
+                  </note>
+                  <note xml:id="m5s1e3" pname="g" oct="4" dur="4">
+                    <verse n="1"><syl wordpos="m" con="d">lig</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m5s2e0" dur="8"/>
+                  <chord xml:id="m5s2e1" dur="4">
+                    <note xml:id="m5s2e1n0" pname="e" oct="5" accid="n"/>
+                    <note xml:id="m5s2e1n1" pname="g" oct="5"/>
+                    <note xml:id="m5s2e1n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m5s2e2" dur="8">
+                    <note xml:id="m5s2e2n0" pname="e" oct="5"/>
+                    <note xml:id="m5s2e2n1" pname="g" oct="5"/>
+                    <note xml:id="m5s2e2n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m5s2e3" dur="8">
+                    <note xml:id="m5s2e3n0" pname="e" oct="5"/>
+                    <note xml:id="m5s2e3n1" pname="g" oct="5"/>
+                    <note xml:id="m5s2e3n2" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m5s2e4" dur="8"/>
+                  <rest xml:id="m5s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m5s3e0" dur="4"/>
+                  <chord xml:id="m5s3e1" dur="2">
+                    <note xml:id="m5s3e1n0" pname="e" oct="4"/>
+                    <note xml:id="m5s3e1n1" pname="g" oct="4"/>
+                    <note xml:id="m5s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m5s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m5s1e0" endid="#m6s1e1"/>
+              <dir staff="2" tstamp="1" place="above"><rend fontstyle="italic">(simile)</rend></dir>
+              <dir staff="2" tstamp="1.5" place="below"><rend fontstyle="italic">sempre dolcissimo</rend></dir>
+              <dynam staff="3" tstamp="2" place="above">pp</dynam>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="6">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m6s1e0" pname="c" oct="5" dur="2">
+                    <verse n="1"><syl wordpos="m" con="d">tu</syl></verse>
+                  </note>
+                  <note xml:id="m6s1e1" pname="a" oct="4" dur="4" accid="f">
+                    <verse n="1"><syl wordpos="t">me,</syl></verse>
+                  </note>
+                  <rest xml:id="m6s1e2" dur="8"/>
+                  <note xml:id="m6s1e3" pname="b" oct="4" dur="8" accid="n">
+                    <verse n="1"><syl>wenn</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m6s2e0" dur="8"/>
+                  <chord xml:id="m6s2e1" dur="4">
+                    <note xml:id="m6s2e1n0" pname="e" oct="5" accid="f"/>
+                    <note xml:id="m6s2e1n1" pname="a" oct="5" accid="f"/>
+                    <note xml:id="m6s2e1n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m6s2e2" dur="8">
+                    <note xml:id="m6s2e2n0" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m6s2e2n1" pname="a" oct="5" accid.ges="f"/>
+                    <note xml:id="m6s2e2n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m6s2e3" dur="8">
+                    <note xml:id="m6s2e3n0" pname="e" oct="5" accid.ges="f"/>
+                    <note xml:id="m6s2e3n1" pname="a" oct="5" accid.ges="f"/>
+                    <note xml:id="m6s2e3n2" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m6s2e4" dur="8"/>
+                  <rest xml:id="m6s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m6s3e0" dur="4"/>
+                  <chord xml:id="m6s3e1" dur="2">
+                    <note xml:id="m6s3e1n0" pname="e" oct="4" accid="f"/>
+                    <note xml:id="m6s3e1n1" pname="a" oct="4" accid="f"/>
+                    <note xml:id="m6s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m6s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m6s1e3" endid="#m8s1e2"/>
+              <hairpin form="dim" staff="1" tstamp="1" tstamp2="0m+3" place="above"/>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="7">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m7s1e0" pname="c" oct="5" dur="4" dots="1">
+                    <verse n="1"><syl>dir</syl></verse>
+                  </note>
+                  <note xml:id="m7s1e1" pname="b" oct="4" dur="8" accid="f">
+                    <verse n="1"><syl>ein</syl></verse>
+                  </note>
+                  <note xml:id="m7s1e2" pname="a" oct="4" dur="4" accid="f">
+                    <verse n="1"><syl>Duft</syl></verse>
+                  </note>
+                  <note xml:id="m7s1e3" pname="g" oct="4" dur="4">
+                    <verse n="1"><syl>an's</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m7s2e0" dur="8"/>
+                  <chord xml:id="m7s2e1" dur="4">
+                    <note xml:id="m7s2e1n0" pname="e" oct="5" accid="n"/>
+                    <note xml:id="m7s2e1n1" pname="g" oct="5"/>
+                    <note xml:id="m7s2e1n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m7s2e2" dur="8">
+                    <note xml:id="m7s2e2n0" pname="e" oct="5"/>
+                    <note xml:id="m7s2e2n1" pname="g" oct="5"/>
+                    <note xml:id="m7s2e2n2" pname="c" oct="6"/>
+                  </chord>
+                  <chord xml:id="m7s2e3" dur="8">
+                    <note xml:id="m7s2e3n0" pname="e" oct="5"/>
+                    <note xml:id="m7s2e3n1" pname="g" oct="5"/>
+                    <note xml:id="m7s2e3n2" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m7s2e4" dur="8"/>
+                  <rest xml:id="m7s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m7s3e0" dur="4"/>
+                  <chord xml:id="m7s3e1" dur="2">
+                    <note xml:id="m7s3e1n0" pname="e" oct="4" accid="n"/>
+                    <note xml:id="m7s3e1n1" pname="g" oct="4"/>
+                    <note xml:id="m7s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m7s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <pedal staff="3" tstamp="2" dir="down"/>
+              <pedal staff="3" tstamp="4" dir="up"/>
+            </measure>
+            <measure n="8">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m8s1e0" pname="g" oct="4" dur="4">
+                    <verse n="1"><syl wordpos="i" con="d">Tief</syl></verse>
+                  </note>
+                  <note xml:id="m8s1e1" pname="f" oct="4" dur="2" accid="s"/>
+                  <note xml:id="m8s1e2" pname="e" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl wordpos="t">ste</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m8s2e0" dur="8"/>
+                  <chord xml:id="m8s2e1" dur="4">
+                    <note xml:id="m8s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m8s2e1n1" pname="a" oct="5" accid="s"/>
+                    <note xml:id="m8s2e1n2" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m8s2e2" dur="8">
+                    <note xml:id="m8s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m8s2e2n1" pname="e" oct="5" accid="s"/>
+                    <note xml:id="m8s2e2n2" pname="g" oct="5" accid="s"/>
+                    <note xml:id="m8s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m8s2e3" dur="4">
+                    <note xml:id="m8s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m8s2e3n1" pname="g" oct="5" accid="s"/>
+                    <note xml:id="m8s2e3n2" pname="b" oct="5"/>
+                    <note xml:id="m8s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m8s2e4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m8s3e0" dur="4"/>
+                  <chord xml:id="m8s3e1" dur="4">
+                    <note xml:id="m8s3e1n0" pname="c" oct="4" accid="s" tie="i"/>
+                    <note xml:id="m8s3e1n1" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m8s3e1n2" pname="a" oct="4" accid="s"/>
+                  </chord>
+                  <chord xml:id="m8s3e2" dur="4">
+                    <note xml:id="m8s3e2n0" pname="c" oct="4" accid.ges="s" tie="t"/>
+                    <note xml:id="m8s3e2n1" pname="g" oct="4" accid="s"/>
+                    <note xml:id="m8s3e2n2" pname="b" oct="4"/>
+                  </chord>
+                  <rest xml:id="m8s3e3" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m8s1e0" endid="#m8s1e1"/>
+              <hairpin form="dim" staff="1" tstamp="1" tstamp2="0m+2" place="above"/>
+              <dynam staff="2" tstamp="1.5" place="below">ppp</dynam>
+            </measure>
+            <sb/>
+            <measure n="9">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m9s1e0" pname="g" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl con="u">rührt,</syl></verse>
+                  </note>
+                  <note xml:id="m9s1e1" pname="f" oct="4" dur="4" accid="s"/>
+                  <rest xml:id="m9s1e2" dur="4"/>
+                  <note xml:id="m9s1e3" pname="a" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl>da</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m9s2e0" dur="8"/>
+                  <chord xml:id="m9s2e1" dur="4">
+                    <note xml:id="m9s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m9s2e1n1" pname="f" oct="5" accid="s"/>
+                    <note xml:id="m9s2e1n2" pname="a" oct="5" accid="s"/>
+                    <note xml:id="m9s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m9s2e2" dur="8">
+                    <note xml:id="m9s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e2n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e2n2" pname="a" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m9s2e3" dur="8">
+                    <note xml:id="m9s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e3n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e3n2" pname="a" oct="5" accid.ges="s"/>
+                    <note xml:id="m9s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m9s2e4" dur="8"/>
+                  <rest xml:id="m9s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m9s3e0" dur="4"/>
+                  <chord xml:id="m9s3e1" dur="2">
+                    <note xml:id="m9s3e1n0" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m9s3e1n1" pname="a" oct="4" accid="s"/>
+                  </chord>
+                  <rest xml:id="m9s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m9s1e0" endid="#m9s1e1"/>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="10">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m10s1e0" pname="c" oct="5" dur="4" dots="1" artic="ten" accid="s">
+                    <verse n="1"><syl wordpos="i" con="d">su</syl></verse>
+                  </note>
+                  <note xml:id="m10s1e1" pname="b" oct="4" dur="8">
+                    <verse n="1"><syl wordpos="t">che</syl></verse>
+                  </note>
+                  <note xml:id="m10s1e2" pname="a" oct="4" dur="4" accid="n">
+                    <verse n="1"><syl>nicht</syl></verse>
+                  </note>
+                  <note xml:id="m10s1e3" pname="g" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl>die</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m10s2e0" dur="8"/>
+                  <chord xml:id="m10s2e1" dur="4">
+                    <note xml:id="m10s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m10s2e1n1" pname="e" oct="5" accid="s"/>
+                    <note xml:id="m10s2e1n2" pname="a" oct="5" accid="n"/>
+                    <note xml:id="m10s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m10s2e2" dur="8">
+                    <note xml:id="m10s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m10s2e2n1" pname="e" oct="5" accid.ges="s"/>
+                    <note xml:id="m10s2e2n2" pname="a" oct="5"/>
+                    <note xml:id="m10s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m10s2e3" dur="8">
+                    <note xml:id="m10s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m10s2e3n1" pname="e" oct="5" accid.ges="s"/>
+                    <note xml:id="m10s2e3n2" pname="a" oct="5"/>
+                    <note xml:id="m10s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m10s2e4" dur="8"/>
+                  <rest xml:id="m10s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m10s3e0" dur="4"/>
+                  <chord xml:id="m10s3e1" dur="2">
+                    <note xml:id="m10s3e1n0" pname="e" oct="4" accid="s"/>
+                    <note xml:id="m10s3e1n1" pname="a" oct="4" accid="n"/>
+                  </chord>
+                  <rest xml:id="m10s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <dynam staff="2" tstamp="1.5" place="below">sempre pp</dynam>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="11">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m11s1e0" pname="c" oct="5" dur="2" accid="s">
+                    <verse n="1"><syl wordpos="i" con="d">Blu</syl></verse>
+                  </note>
+                  <note xml:id="m11s1e1" pname="a" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl wordpos="t">me,</syl></verse>
+                  </note>
+                  <rest xml:id="m11s1e2" dur="8"/>
+                  <note xml:id="m11s1e3" pname="a" oct="4" dur="8" accid.ges="s">
+                    <verse n="1"><syl>der</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m11s2e0" dur="8"/>
+                  <chord xml:id="m11s2e1" dur="4">
+                    <note xml:id="m11s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m11s2e1n1" pname="f" oct="5" accid="s"/>
+                    <note xml:id="m11s2e1n2" pname="a" oct="5" accid="s"/>
+                    <note xml:id="m11s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m11s2e2" dur="8">
+                    <note xml:id="m11s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e2n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e2n2" pname="a" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m11s2e3" dur="8">
+                    <note xml:id="m11s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e3n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e3n2" pname="a" oct="5" accid.ges="s"/>
+                    <note xml:id="m11s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m11s2e4" dur="8"/>
+                  <rest xml:id="m11s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m11s3e0" dur="4"/>
+                  <chord xml:id="m11s3e1" dur="2">
+                    <note xml:id="m11s3e1n0" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m11s3e1n1" pname="a" oct="4" accid="s"/>
+                  </chord>
+                  <rest xml:id="m11s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m11s1e0" endid="#m11s1e1"/>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="12">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m12s1e0" pname="c" oct="5" dur="4" dots="1" artic="ten" accid="s">
+                    <verse n="1"><syl>ihn</syl></verse>
+                  </note>
+                  <note xml:id="m12s1e1" pname="b" oct="4" dur="8">
+                    <verse n="1"><syl>ein</syl></verse>
+                  </note>
+                  <note xml:id="m12s1e2" pname="a" oct="4" dur="4" accid="n">
+                    <verse n="1"><syl>Hauch</syl></verse>
+                  </note>
+                  <note xml:id="m12s1e3" pname="g" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl wordpos="i" con="d">ent</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m12s2e0" dur="8"/>
+                  <chord xml:id="m12s2e1" dur="4">
+                    <note xml:id="m12s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m12s2e1n1" pname="e" oct="5" accid="s"/>
+                    <note xml:id="m12s2e1n2" pname="a" oct="5" accid="n"/>
+                    <note xml:id="m12s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m12s2e2" dur="8">
+                    <note xml:id="m12s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m12s2e2n1" pname="e" oct="5" accid.ges="s"/>
+                    <note xml:id="m12s2e2n2" pname="a" oct="5"/>
+                    <note xml:id="m12s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m12s2e3" dur="8">
+                    <note xml:id="m12s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m12s2e3n1" pname="e" oct="5" accid.ges="s"/>
+                    <note xml:id="m12s2e3n2" pname="a" oct="5"/>
+                    <note xml:id="m12s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m12s2e4" dur="8"/>
+                  <rest xml:id="m12s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m12s3e0" dur="4"/>
+                  <chord xml:id="m12s3e1" dur="2">
+                    <note xml:id="m12s3e1n0" pname="e" oct="4" accid="s"/>
+                    <note xml:id="m12s3e1n1" pname="a" oct="4" accid="n"/>
+                  </chord>
+                  <rest xml:id="m12s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <pb n="32"/>
+            <measure n="13">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m13s1e0" pname="c" oct="5" dur="2" accid="s">
+                    <verse n="1"><syl wordpos="t">führt.</syl></verse>
+                  </note>
+                  <rest xml:id="m13s1e1" dur="2"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m13s2e0" dur="8"/>
+                  <chord xml:id="m13s2e1" dur="4">
+                    <note xml:id="m13s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m13s2e1n1" pname="e" oct="5" accid="n"/>
+                    <note xml:id="m13s2e1n2" pname="a" oct="5"/>
+                    <note xml:id="m13s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m13s2e2" dur="8">
+                    <note xml:id="m13s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m13s2e2n1" pname="e" oct="5"/>
+                    <note xml:id="m13s2e2n2" pname="a" oct="5"/>
+                    <note xml:id="m13s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m13s2e3" dur="8">
+                    <note xml:id="m13s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m13s2e3n1" pname="e" oct="5"/>
+                    <note xml:id="m13s2e3n2" pname="a" oct="5"/>
+                    <note xml:id="m13s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m13s2e4" dur="8"/>
+                  <rest xml:id="m13s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m13s3e0" dur="4"/>
+                  <chord xml:id="m13s3e1" dur="2">
+                    <note xml:id="m13s3e1n0" pname="e" oct="4" accid="n"/>
+                    <note xml:id="m13s3e1n1" pname="a" oct="4"/>
+                  </chord>
+                  <rest xml:id="m13s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <dir staff="2" tstamp="1.5" place="above"><rend fontstyle="italic">un poco rall. e perdendosi</rend></dir>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="14">
+              <staff n="1">
+                <layer n="1">
+                  <rest xml:id="m14s1e0" dur="2"/>
+                  <rest xml:id="m14s1e1" dur="4" fermata="above"/>
+                  <note xml:id="m14s1e2" pname="f" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl>Der</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m14s2e0" dur="8"/>
+                  <chord xml:id="m14s2e1" dur="4">
+                    <note xml:id="m14s2e1n0" pname="c" oct="5" accid="s"/>
+                    <note xml:id="m14s2e1n1" pname="f" oct="5" accid="s"/>
+                    <note xml:id="m14s2e1n2" pname="a" oct="5"/>
+                    <note xml:id="m14s2e1n3" pname="c" oct="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m14s2e2" dur="8">
+                    <note xml:id="m14s2e2n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m14s2e2n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m14s2e2n2" pname="a" oct="5"/>
+                    <note xml:id="m14s2e2n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m14s2e3" dur="8">
+                    <note xml:id="m14s2e3n0" pname="c" oct="5" accid.ges="s"/>
+                    <note xml:id="m14s2e3n1" pname="f" oct="5" accid.ges="s"/>
+                    <note xml:id="m14s2e3n2" pname="a" oct="5"/>
+                    <note xml:id="m14s2e3n3" pname="c" oct="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m14s2e4" dur="8" fermata="above"/>
+                  <rest xml:id="m14s2e5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m14s3e0" dur="4"/>
+                  <chord xml:id="m14s3e1" dur="4" dots="1">
+                    <note xml:id="m14s3e1n0" pname="c" oct="4" accid="s"/>
+                    <note xml:id="m14s3e1n1" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m14s3e1n2" pname="a" oct="4"/>
+                  </chord>
+                  <rest xml:id="m14s3e2" dur="8" fermata="above"/>
+                  <rest xml:id="m14s3e3" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m14s1e2" endid="#m15s1e0"/>
+              <dynam staff="1" tstamp="4" place="above">p</dynam>
+              <pedal staff="3" tstamp="2" dir="down"/>
+              <pedal staff="3" tstamp="4" dir="up"/>
+            </measure>
+            <measure n="15">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m15s1e0" pname="d" oct="5" dur="2" accid="s">
+                    <verse n="1"><syl>Duft</syl></verse>
+                  </note>
+                  <rest xml:id="m15s1e1" dur="4"/>
+                  <note xml:id="m15s1e2" pname="e" oct="5" dur="4">
+                    <verse n="1"><syl>läßt</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m15s2e0" dur="8"/>
+                  <chord xml:id="m15s2e1" dur="4">
+                    <note xml:id="m15s2e1n0" pname="d" oct="4" oct.ges="5" accid="s"/>
+                    <note xml:id="m15s2e1n1" pname="f" oct="4" oct.ges="5" accid="s"/>
+                    <note xml:id="m15s2e1n2" pname="b" oct="4" oct.ges="5"/>
+                    <note xml:id="m15s2e1n3" pname="d" oct="5" oct.ges="6" accid="s"/>
+                  </chord>
+                  <chord xml:id="m15s2e2" dur="8">
+                    <note xml:id="m15s2e2n0" pname="d" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m15s2e2n1" pname="f" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m15s2e2n2" pname="b" oct="4" oct.ges="5"/>
+                    <note xml:id="m15s2e2n3" pname="d" oct="5" oct.ges="6" accid.ges="s"/>
+                  </chord>
+                  <chord xml:id="m15s2e3" dur="4">
+                    <note xml:id="m15s2e3n0" pname="d" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m15s2e3n1" pname="f" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m15s2e3n2" pname="b" oct="4" oct.ges="5"/>
+                    <note xml:id="m15s2e3n3" pname="d" oct="5" oct.ges="6" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m15s2e4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m15s3e0" dur="4"/>
+                  <chord xml:id="m15s3e1" dur="4">
+                    <note xml:id="m15s3e1n0" pname="b" oct="3"/>
+                    <note xml:id="m15s3e1n1" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m15s3e1n2" pname="b" oct="4"/>
+                  </chord>
+                  <chord xml:id="m15s3e2" dur="4">
+                    <note xml:id="m15s3e2n0" pname="b" oct="3"/>
+                    <note xml:id="m15s3e2n1" pname="f" oct="4" accid.ges="s"/>
+                    <note xml:id="m15s3e2n2" pname="b" oct="4"/>
+                  </chord>
+                  <rest xml:id="m15s3e3" dur="4"/>
+                </layer>
+              </staff>
+              <octave staff="2" dis="8" dis.place="above" startid="#m15s2e1" endid="#m16s2e3" extender="true"/>
+              <dir staff="2" tstamp="1.5" tstamp2="1m+4" extender="true" place="below"><rend fontstyle="italic">cresc. molto</rend></dir>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="16">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m16s1e0" pname="e" oct="5" dur="2" dots="1" fermata="above" accid="f">
+                    <verse n="1"><syl wordpos="i" con="d">Ew'</syl></verse>
+                  </note>
+                  <note xml:id="m16s1e1" pname="d" oct="5" dur="4">
+                    <verse n="1"><syl wordpos="t">ges</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m16s2e0" dur="8"/>
+                  <chord xml:id="m16s2e1" dur="4">
+                    <note xml:id="m16s2e1n0" pname="e" oct="4" oct.ges="5" accid="f"/>
+                    <note xml:id="m16s2e1n1" pname="f" oct="4" oct.ges="5" accid="s"/>
+                    <note xml:id="m16s2e1n2" pname="c" oct="5" oct.ges="6"/>
+                    <note xml:id="m16s2e1n3" pname="e" oct="5" oct.ges="6" accid="f"/>
+                  </chord>
+                  <chord xml:id="m16s2e2" dur="8">
+                    <note xml:id="m16s2e2n0" pname="e" oct="4" oct.ges="5" accid.ges="f"/>
+                    <note xml:id="m16s2e2n1" pname="f" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m16s2e2n2" pname="c" oct="5" oct.ges="6"/>
+                    <note xml:id="m16s2e2n3" pname="e" oct="5" oct.ges="6" accid.ges="f"/>
+                  </chord>
+                  <chord xml:id="m16s2e3" dur="4">
+                    <note xml:id="m16s2e3n0" pname="e" oct="4" oct.ges="5" accid.ges="f"/>
+                    <note xml:id="m16s2e3n1" pname="f" oct="4" oct.ges="5" accid.ges="s"/>
+                    <note xml:id="m16s2e3n2" pname="c" oct="5" oct.ges="6"/>
+                    <note xml:id="m16s2e3n3" pname="e" oct="5" oct.ges="6" accid.ges="f"/>
+                  </chord>
+                  <rest xml:id="m16s2e4" dur="4" fermata="above"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m16s3e0" dur="4"/>
+                  <chord xml:id="m16s3e1" dur="4">
+                    <note xml:id="m16s3e1n0" pname="a" oct="3" accid="f"/>
+                    <note xml:id="m16s3e1n1" pname="e" oct="4" accid="f"/>
+                    <note xml:id="m16s3e1n2" pname="f" oct="4" accid="s"/>
+                    <note xml:id="m16s3e1n3" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m16s3e2" dur="4">
+                    <note xml:id="m16s3e2n0" pname="a" oct="3" accid.ges="f"/>
+                    <note xml:id="m16s3e2n1" pname="e" oct="4" accid.ges="f"/>
+                    <note xml:id="m16s3e2n2" pname="f" oct="4" accid.ges="s"/>
+                    <note xml:id="m16s3e2n3" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m16s3e3" dur="4" fermata="above"/>
+                </layer>
+              </staff>
+              <arpeg plist="#m16s3e1" order="up"/>
+              <arpeg plist="#m16s3e2" order="up"/>
+              <dir staff="1" tstamp="1" place="above"><rend fontstyle="italic">lang</rend></dir>
+              <hairpin form="cres" staff="1" tstamp="1" tstamp2="0m+2.5" place="above"/>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="17">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m17s1e0" pname="b" oct="4" dur="4">
+                    <verse n="1"><syl wordpos="i" con="d">ah</syl></verse>
+                  </note>
+                  <note xml:id="m17s1e1" pname="c" oct="5" dur="4">
+                    <verse n="1"><syl wordpos="t">nen,</syl></verse>
+                  </note>
+                  <rest xml:id="m17s1e2" dur="4"/>
+                  <rest xml:id="m17s1e3" dur="8"/>
+                  <note xml:id="m17s1e4" pname="f" oct="4" dur="8" accid="s">
+                    <verse n="1"><syl>von</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <mRest xml:id="m17s2e0"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <mRest xml:id="m17s3e0"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m17s1e0" endid="#m17s1e1"/>
+              <dir staff="1" tstamp="1" place="above"><rend fontstyle="italic">rit.</rend></dir>
+              <hairpin form="dim" staff="1" tstamp="1" tstamp2="0m+2" place="above"/>
+            </measure>
+            <sb/>
+            <measure n="18">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m18s1e0" pname="f" oct="4" dur="4" accid="s">
+                    <verse n="1"><syl wordpos="i" con="d">un</syl></verse>
+                  </note>
+                  <note xml:id="m18s1e1" pname="g" oct="4" dur="4">
+                    <verse n="1"><syl wordpos="m" con="d">be</syl></verse>
+                  </note>
+                  <note xml:id="m18s1e2" pname="e" oct="5" dur="4" dots="1">
+                    <verse n="1"><syl wordpos="m" con="d">grenz</syl></verse>
+                  </note>
+                  <note xml:id="m18s1e3" pname="e" oct="5" dur="8">
+                    <verse n="1"><syl wordpos="t">tem</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m18s2e0" dur="8"/>
+                  <chord xml:id="m18s2e1" dur="4">
+                    <note xml:id="m18s2e1n0" pname="e" oct="4" oct.ges="5" accid="n"/>
+                    <note xml:id="m18s2e1n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m18s2e1n2" pname="b" oct="4" oct.ges="5" accid="f"/>
+                    <note xml:id="m18s2e1n3" pname="e" oct="5" oct.ges="6" accid="n"/>
+                  </chord>
+                  <chord xml:id="m18s2e2" dur="8">
+                    <note xml:id="m18s2e2n0" pname="e" oct="4" oct.ges="5"/>
+                    <note xml:id="m18s2e2n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m18s2e2n2" pname="b" oct="4" oct.ges="5" accid.ges="f"/>
+                    <note xml:id="m18s2e2n3" pname="e" oct="5" oct.ges="6"/>
+                  </chord>
+                  <chord xml:id="m18s2e3" dur="4">
+                    <note xml:id="m18s2e3n0" pname="e" oct="4" oct.ges="5"/>
+                    <note xml:id="m18s2e3n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m18s2e3n2" pname="b" oct="4" oct.ges="5" accid.ges="f"/>
+                    <note xml:id="m18s2e3n3" pname="e" oct="5" oct.ges="6"/>
+                  </chord>
+                  <rest xml:id="m18s2e4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m18s3e0" dur="4"/>
+                  <chord xml:id="m18s3e1" dur="4">
+                    <note xml:id="m18s3e1n0" pname="c" oct="4"/>
+                    <note xml:id="m18s3e1n1" pname="g" oct="4"/>
+                    <note xml:id="m18s3e1n2" pname="b" oct="4" accid="f"/>
+                  </chord>
+                  <chord xml:id="m18s3e2" dur="4">
+                    <note xml:id="m18s3e2n0" pname="c" oct="4"/>
+                    <note xml:id="m18s3e2n1" pname="g" oct="4"/>
+                    <note xml:id="m18s3e2n2" pname="b" oct="4" accid.ges="f"/>
+                  </chord>
+                  <rest xml:id="m18s3e3" dur="4"/>
+                </layer>
+              </staff>
+              <octave staff="2" dis="8" dis.place="above" startid="#m18s2e1" endid="#m19s2e3" extender="true"/>
+              <hairpin form="cres" staff="1" tstamp="1" tstamp2="0m+3.5" place="above"/>
+              <dir staff="2" tstamp="1.5" place="below"><rend fontstyle="italic">cresc. molto</rend></dir>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="19">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m19s1e0" pname="e" oct="5" dur="2" dots="1" fermata="above">
+                    <verse n="1"><syl wordpos="i" con="d">Le</syl></verse>
+                  </note>
+                  <note xml:id="m19s1e1" pname="d" oct="5" dur="4" accid="s">
+                    <verse n="1"><syl wordpos="t">ben</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m19s2e0" dur="8"/>
+                  <chord xml:id="m19s2e1" dur="4">
+                    <note xml:id="m19s2e1n0" pname="e" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e1n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e1n2" pname="c" oct="5" oct.ges="6" accid="s"/>
+                    <note xml:id="m19s2e1n3" pname="e" oct="5" oct.ges="6"/>
+                  </chord>
+                  <chord xml:id="m19s2e2" dur="8">
+                    <note xml:id="m19s2e2n0" pname="e" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e2n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e2n2" pname="c" oct="5" oct.ges="6" accid.ges="s"/>
+                    <note xml:id="m19s2e2n3" pname="e" oct="5" oct.ges="6"/>
+                  </chord>
+                  <chord xml:id="m19s2e3" dur="4" artic="acc">
+                    <note xml:id="m19s2e3n0" pname="e" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e3n1" pname="g" oct="4" oct.ges="5"/>
+                    <note xml:id="m19s2e3n2" pname="c" oct="5" oct.ges="6" accid.ges="s"/>
+                    <note xml:id="m19s2e3n3" pname="e" oct="5" oct.ges="6"/>
+                  </chord>
+                  <rest xml:id="m19s2e4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m19s3e0" dur="4"/>
+                  <chord xml:id="m19s3e1" dur="4">
+                    <note xml:id="m19s3e1n0" pname="a" oct="3"/>
+                    <note xml:id="m19s3e1n1" pname="e" oct="4"/>
+                    <note xml:id="m19s3e1n2" pname="g" oct="4"/>
+                    <note xml:id="m19s3e1n3" pname="c" oct="5" accid="s"/>
+                  </chord>
+                  <chord xml:id="m19s3e2" dur="4">
+                    <note xml:id="m19s3e2n0" pname="a" oct="3"/>
+                    <note xml:id="m19s3e2n1" pname="e" oct="4"/>
+                    <note xml:id="m19s3e2n2" pname="g" oct="4"/>
+                    <note xml:id="m19s3e2n3" pname="c" oct="5" accid.ges="s"/>
+                  </chord>
+                  <rest xml:id="m19s3e3" dur="4"/>
+                </layer>
+              </staff>
+              <arpeg plist="#m19s3e1" order="up"/>
+              <arpeg plist="#m19s3e2" order="up"/>
+              <dir staff="1" tstamp="1" place="above"><rend fontstyle="italic">rinforz.</rend></dir>
+              <pedal staff="3" tstamp="2" dir="down"/>
+            </measure>
+            <measure n="20">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m20s1e0" pname="c" oct="5" dur="2" accid="s">
+                    <verse n="1"><syl>voll;</syl></verse>
+                  </note>
+                  <rest xml:id="m20s1e1" dur="4" fermata="above"/>
+                  <note xml:id="m20s1e2" pname="d" oct="5" dur="4" accid="f">
+                    <verse n="1"><syl>die</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m20s2e0" dur="2"/>
+                  <rest xml:id="m20s2e1" dur="4" fermata="above"/>
+                  <rest xml:id="m20s2e2" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m20s3e0" dur="2"/>
+                  <rest xml:id="m20s3e1" dur="4" fermata="above"/>
+                  <rest xml:id="m20s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <dynam staff="1" tstamp="4" place="above">p</dynam>
+              <dir staff="1" tstamp="4" place="above"><rend fontstyle="italic">sotto voce</rend></dir>
+              <pedal staff="3" tstamp="1" dir="up"/>
+            </measure>
+            <measure n="21">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m21s1e0" pname="c" oct="5" dur="4" dots="1" artic="ten">
+                    <verse n="1"><syl wordpos="i" con="d">Blu</syl></verse>
+                  </note>
+                  <note xml:id="m21s1e1" pname="b" oct="4" dur="8" accid="f">
+                    <verse n="1"><syl wordpos="t">me</syl></verse>
+                  </note>
+                  <note xml:id="m21s1e2" pname="a" oct="4" dur="4" artic="stacc" accid="f">
+                    <verse n="1"><syl>kann</syl></verse>
+                  </note>
+                  <note xml:id="m21s1e3" pname="g" oct="4" dur="4" artic="stacc">
+                    <verse n="1"><syl>nur</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <mRest xml:id="m21s2e0"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m21s3e0" dur="4"/>
+                  <chord xml:id="m21s3e1" dur="2">
+                    <note xml:id="m21s3e1n0" pname="b" oct="3" accid="f"/>
+                    <note xml:id="m21s3e1n1" pname="c" oct="4"/>
+                    <note xml:id="m21s3e1n2" pname="e" oct="4"/>
+                    <note xml:id="m21s3e1n3" pname="g" oct="4"/>
+                  </chord>
+                  <rest xml:id="m21s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m21s1e2" endid="#m21s1e3"/>
+            </measure>
+            <measure n="22">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m22s1e0" pname="d" oct="5" dur="4" artic="ten" accid="f">
+                    <verse n="1"><syl wordpos="i" con="d">mah</syl></verse>
+                  </note>
+                  <note xml:id="m22s1e1" pname="c" oct="5" dur="4">
+                    <verse n="1"><syl wordpos="t">nen,</syl></verse>
+                  </note>
+                  <rest xml:id="m22s1e2" dur="4"/>
+                  <rest xml:id="m22s1e3" dur="8"/>
+                  <note xml:id="m22s1e4" pname="b" oct="4" dur="8" accid="n">
+                    <verse n="1"><syl>wie</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m22s2e0" dur="2"/>
+                  <chord xml:id="m22s2e1" dur="4">
+                    <note xml:id="m22s2e1n0" pname="d" oct="5" accid="f"/>
+                    <note xml:id="m22s2e1n1" pname="d" oct="6" accid="f"/>
+                  </chord>
+                  <chord xml:id="m22s2e2" dur="8">
+                    <note xml:id="m22s2e2n0" pname="c" oct="5"/>
+                    <note xml:id="m22s2e2n1" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m22s2e3" dur="8"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m22s3e0" dur="4"/>
+                  <chord xml:id="m22s3e1" dur="2">
+                    <note xml:id="m22s3e1n0" pname="a" oct="3" accid="f"/>
+                    <note xml:id="m22s3e1n1" pname="c" oct="4"/>
+                    <note xml:id="m22s3e1n2" pname="f" oct="4"/>
+                  </chord>
+                  <rest xml:id="m22s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m22s1e0" endid="#m22s1e1"/>
+              <slur staff="2" startid="#m22s2e1" endid="#m22s2e2"/>
+              <dynam staff="2" tstamp="3" place="below">p</dynam>
+              <hairpin form="dim" staff="2" tstamp="3" tstamp2="0m+4.5" place="below"/>
+            </measure>
+            <sb/>
+            <measure n="23">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m23s1e0" pname="c" oct="5" dur="4" dots="1">
+                    <verse n="1"><syl>schnell</syl></verse>
+                  </note>
+                  <note xml:id="m23s1e1" pname="b" oct="4" dur="8" accid="f">
+                    <verse n="1"><syl>sie</syl></verse>
+                  </note>
+                  <note xml:id="m23s1e2" pname="a" oct="4" dur="4" artic="stacc" accid="f">
+                    <verse n="1"><syl wordpos="i" con="d">wel</syl></verse>
+                  </note>
+                  <note xml:id="m23s1e3" pname="g" oct="4" dur="4" artic="stacc">
+                    <verse n="1"><syl wordpos="t">ken</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <mRest xml:id="m23s2e0"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m23s3e0" dur="4"/>
+                  <chord xml:id="m23s3e1" dur="2">
+                    <note xml:id="m23s3e1n0" pname="b" oct="3" accid="f"/>
+                    <note xml:id="m23s3e1n1" pname="c" oct="4"/>
+                    <note xml:id="m23s3e1n2" pname="e" oct="4"/>
+                    <note xml:id="m23s3e1n3" pname="g" oct="4"/>
+                  </chord>
+                  <rest xml:id="m23s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m23s1e2" endid="#m23s1e3"/>
+            </measure>
+            <measure n="24">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m24s1e0" pname="d" oct="5" dur="4" artic="ten" accid="f">
+                    <verse n="1"><syl con="u">soll</syl></verse>
+                  </note>
+                  <note xml:id="m24s1e1" pname="c" oct="5" dur="4"/>
+                  <rest xml:id="m24s1e2" dur="4"/>
+                  <rest xml:id="m24s1e3" dur="8"/>
+                  <note xml:id="m24s1e4" pname="c" oct="5" dur="8">
+                    <verse n="1"><syl>wie</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m24s2e0" dur="2"/>
+                  <chord xml:id="m24s2e1" dur="4">
+                    <note xml:id="m24s2e1n0" pname="d" oct="5" accid="f"/>
+                    <note xml:id="m24s2e1n1" pname="d" oct="6" accid="f"/>
+                  </chord>
+                  <chord xml:id="m24s2e2" dur="8">
+                    <note xml:id="m24s2e2n0" pname="c" oct="5"/>
+                    <note xml:id="m24s2e2n1" pname="c" oct="6"/>
+                  </chord>
+                  <rest xml:id="m24s2e3" dur="8"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m24s3e0" dur="4"/>
+                  <clef shape="F" line="4"/>
+                  <chord xml:id="m24s3e1" dur="2">
+                    <note xml:id="m24s3e1n0" pname="g" oct="3" accid="f"/>
+                    <note xml:id="m24s3e1n1" pname="a" oct="3" accid="f"/>
+                    <note xml:id="m24s3e1n2" pname="d" oct="4" accid="f"/>
+                  </chord>
+                  <rest xml:id="m24s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m24s1e0" endid="#m24s1e1"/>
+              <slur staff="2" startid="#m24s2e1" endid="#m24s2e2"/>
+              <hairpin form="dim" staff="2" tstamp="3" tstamp2="0m+4.5" place="below"/>
+            </measure>
+            <measure n="25">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m25s1e0" pname="c" oct="5" dur="4">
+                    <verse n="1"><syl con="u">schnell</syl></verse>
+                  </note>
+                  <note xml:id="m25s1e1" pname="b" oct="4" dur="4"/>
+                  <rest xml:id="m25s1e2" dur="4"/>
+                  <rest xml:id="m25s1e3" dur="8"/>
+                  <note xml:id="m25s1e4" pname="d" oct="4" dur="8">
+                    <verse n="1"><syl>sie</syl></verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m25s2e0" dur="2"/>
+                  <chord xml:id="m25s2e1" dur="8">
+                    <note xml:id="m25s2e1n0" pname="b" oct="4"/>
+                    <note xml:id="m25s2e1n1" pname="b" oct="5"/>
+                  </chord>
+                  <rest xml:id="m25s2e2" dur="8"/>
+                  <rest xml:id="m25s2e3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m25s3e0" dur="4"/>
+                  <chord xml:id="m25s3e1" dur="2">
+                    <note xml:id="m25s3e1n0" pname="f" oct="3"/>
+                    <note xml:id="m25s3e1n1" pname="g" oct="3" accid="s"/>
+                    <note xml:id="m25s3e1n2" pname="d" oct="4"/>
+                  </chord>
+                  <rest xml:id="m25s3e2" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="1" startid="#m25s1e0" endid="#m25s1e1"/>
+            </measure>
+            <measure n="26">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="m26s1e0" pname="f" oct="4" dur="4" dots="1" artic="acc">
+                    <verse n="1"><syl wordpos="i" con="d">wel</syl></verse>
+                  </note>
+                  <note xml:id="m26s1e1" pname="e" oct="4" dur="8">
+                    <verse n="1"><syl wordpos="t">ken</syl></verse>
+                  </note>
+                  <note xml:id="m26s1e2" pname="e" oct="4" dur="4">
+                    <verse n="1"><syl>soll.</syl></verse>
+                  </note>
+                  <rest xml:id="m26s1e3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <mRest xml:id="m26s2e0"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <mRest xml:id="m26s3e0"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="27" right="dbl">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m27s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <rest xml:id="m27s2e0" dur="2"/>
+                  <chord xml:id="m27s2e1" dur="2">
+                    <note xml:id="m27s2e1n0" pname="b" oct="4"/>
+                    <note xml:id="m27s2e1n1" pname="e" oct="5"/>
+                    <note xml:id="m27s2e1n2" pname="g" oct="5" accid="s"/>
+                    <note xml:id="m27s2e1n3" pname="b" oct="5"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m27s3e0" dur="2"/>
+                  <chord xml:id="m27s3e1" dur="2">
+                    <note xml:id="m27s3e1n0" pname="e" oct="2"/>
+                    <note xml:id="m27s3e1n1" pname="e" oct="3"/>
+                  </chord>
+                </layer>
+              </staff>
+              <dynam staff="2" tstamp="3" place="below">pp</dynam>
+              <dir staff="2" tstamp="3" place="below"><rend fontstyle="italic">dolciss.</rend></dir>
+              <pedal staff="3" tstamp="3" dir="down"/>
+            </measure>
+            <sb/>
+            <scoreDef keysig="4f"/>
+            <measure n="28">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m28s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="m28s2e0" pname="c" oct="5" dur="16" grace="unacc" stem.mod="1slash"/>
+                  <note xml:id="m28s2e1" pname="e" oct="5" dur="16" grace="unacc" stem.mod="1slash" accid="n"/>
+                  <note xml:id="m28s2e2" pname="c" oct="6" dur="4" dots="1"/>
+                  <note xml:id="m28s2e3" pname="b" oct="5" dur="8" accid.ges="f"/>
+                  <note xml:id="m28s2e4" pname="a" oct="5" dur="4" accid.ges="f"/>
+                  <note xml:id="m28s2e5" pname="g" oct="5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <chord xml:id="m28s3e0" dur="8">
+                    <note xml:id="m28s3e0n0" pname="a" oct="1" accid.ges="f"/>
+                    <note xml:id="m28s3e0n1" pname="a" oct="2" accid.ges="f"/>
+                  </chord>
+                  <clef shape="G" line="2"/>
+                  <chord xml:id="m28s3e1" dur="4">
+                    <note xml:id="m28s3e1n0" pname="e" oct="4" accid="n"/>
+                    <note xml:id="m28s3e1n1" pname="g" oct="4"/>
+                    <note xml:id="m28s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m28s3e2" dur="8">
+                    <note xml:id="m28s3e2n0" pname="e" oct="4"/>
+                    <note xml:id="m28s3e2n1" pname="g" oct="4"/>
+                    <note xml:id="m28s3e2n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m28s3e3" dur="4">
+                    <note xml:id="m28s3e3n0" pname="e" oct="4"/>
+                    <note xml:id="m28s3e3n1" pname="g" oct="4"/>
+                    <note xml:id="m28s3e3n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m28s3e4" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m28s2e2" endid="#m29s2e1"/>
+              <arpeg plist="#m28s3e0" order="up"/>
+              <dir staff="2" tstamp="1" place="above"><rend fontstyle="italic">sehr ruhig verhallend</rend></dir>
+              <pedal staff="3" tstamp="1" dir="down"/>
+            </measure>
+            <measure n="29">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m29s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="m29s2e0" pname="c" oct="6" dur="2"/>
+                  <note xml:id="m29s2e1" pname="a" oct="5" dur="4" accid.ges="f"/>
+                  <note xml:id="m29s2e2" pname="b" oct="3" dur="4" accid="n"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m29s3e0" dur="8"/>
+                  <chord xml:id="m29s3e1" dur="4">
+                    <note xml:id="m29s3e1n0" pname="e" oct="4" accid="f"/>
+                    <note xml:id="m29s3e1n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m29s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m29s3e2" dur="8">
+                    <note xml:id="m29s3e2n0" pname="e" oct="4" accid.ges="f"/>
+                    <note xml:id="m29s3e2n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m29s3e2n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m29s3e3" dur="4">
+                    <note xml:id="m29s3e3n0" pname="e" oct="4" accid.ges="f"/>
+                    <note xml:id="m29s3e3n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m29s3e3n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m29s3e4" dur="4"/>
+                </layer>
+              </staff>
+              <hairpin form="dim" staff="2" tstamp="1" tstamp2="0m+3" place="below"/>
+              <pedal staff="3" tstamp="1" dir="down"/>
+              <pedal staff="3" tstamp="4" dir="up"/>
+            </measure>
+            <measure n="30">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m30s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="m30s2e0" pname="c" oct="4" dur="4" dots="1"/>
+                  <note xml:id="m30s2e1" pname="b" oct="3" dur="8" accid.ges="f"/>
+                  <note xml:id="m30s2e2" pname="a" oct="3" dur="4" accid.ges="f"/>
+                  <note xml:id="m30s2e3" pname="g" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m30s3e0" dur="8"/>
+                  <chord xml:id="m30s3e1" dur="4">
+                    <note xml:id="m30s3e1n0" pname="e" oct="4" accid="n"/>
+                    <note xml:id="m30s3e1n1" pname="g" oct="4"/>
+                    <note xml:id="m30s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m30s3e2" dur="8">
+                    <note xml:id="m30s3e2n0" pname="e" oct="4"/>
+                    <note xml:id="m30s3e2n1" pname="g" oct="4"/>
+                    <note xml:id="m30s3e2n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m30s3e3" dur="4">
+                    <note xml:id="m30s3e3n0" pname="e" oct="4"/>
+                    <note xml:id="m30s3e3n1" pname="g" oct="4"/>
+                    <note xml:id="m30s3e3n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m30s3e4" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m30s2e0" endid="#m30s2e3"/>
+              <dir staff="2" tstamp="1" tstamp2="1m+4" extender="true" place="above"><rend fontstyle="italic">rallent.</rend></dir>
+              <dynam staff="3" tstamp="1.5" place="above">pp</dynam>
+            </measure>
+            <measure n="31" right="end">
+              <staff n="1">
+                <layer n="1">
+                  <mRest xml:id="m31s1e0"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="m31s2e0" pname="c" oct="4" dur="2"/>
+                  <note xml:id="m31s2e1" pname="a" oct="3" dur="4" accid.ges="f"/>
+                  <rest xml:id="m31s2e2" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <rest xml:id="m31s3e0" dur="8"/>
+                  <chord xml:id="m31s3e1" dur="4">
+                    <note xml:id="m31s3e1n0" pname="e" oct="4" accid="f"/>
+                    <note xml:id="m31s3e1n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m31s3e1n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m31s3e2" dur="8">
+                    <note xml:id="m31s3e2n0" pname="e" oct="4" accid.ges="f"/>
+                    <note xml:id="m31s3e2n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m31s3e2n2" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="m31s3e3" dur="4">
+                    <note xml:id="m31s3e3n0" pname="e" oct="4" accid.ges="f"/>
+                    <note xml:id="m31s3e3n1" pname="a" oct="4" accid.ges="f"/>
+                    <note xml:id="m31s3e3n2" pname="c" oct="5"/>
+                  </chord>
+                  <rest xml:id="m31s3e4" dur="4"/>
+                </layer>
+              </staff>
+              <slur staff="2" startid="#m31s2e0" endid="#m31s2e1"/>
+              <hairpin form="dim" staff="2" tstamp="1" tstamp2="0m+3" place="below"/>
+              <pedal staff="3" tstamp="1" dir="down"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>
